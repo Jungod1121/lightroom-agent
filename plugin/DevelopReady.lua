@@ -1,12 +1,11 @@
-local LrApplication = import 'LrApplication'
-local LrApplicationView = import 'LrApplicationView'
-local LrTasks = import 'LrTasks'
-
 local PhotoLookup = require 'PhotoLookup'
 
 local DevelopReady = {}
 
 function DevelopReady.ensure(photo_id)
+    local LrApplication = import 'LrApplication'
+    local LrApplicationView = import 'LrApplicationView'
+    local LrTasks = import 'LrTasks'
     local catalog = LrApplication.activeCatalog()
     local photo = nil
     catalog:withReadAccessDo(function()
